@@ -1,0 +1,9 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-02T15:40:49.806985535Z",
+  "key_id": "registry-2026-01",
+  "index_url": "https://rslauncher.github.io/rayslash-registry/v1/index.json",
+  "index_sha256": "08348e96b8ef7e765f7d5d802254429942ca4ad47eddcb823cf7aa3a43969a36",
+  "revocations_url": "https://rslauncher.github.io/rayslash-registry/v1/revocations.json",
+  "revocations_sha256": "72f1f227a455514d101186a3791bfd6defb368c13faa274983e7423ac170bc93"
+}
