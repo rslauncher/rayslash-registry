@@ -8,7 +8,7 @@ repository = "https://github.com/rslauncher/rayslash-module-calculator"
 official = true
 review_status = "reviewed"
 github_stars = 0
-updated_at = "2026-07-26T14:34:51Z"
+updated_at = "2026-12-02T15:37:04Z"
 
 [[versions]]
 version = "1.0.2"
@@ -37,5 +37,15 @@ source_commit = "18eeacc7506a4fd50199610a02a709b6ec59581e"
 asset_url = "https://github.com/rslauncher/rayslash-module-calculator/releases/download/v1.0.4/rayslash.calculator-1.0.4.tar.zst"
 sha256 = "459e7abcf349ed0b542b84fde89fa90e2cb96e488913749b8b56c1d33d2d6901"
 size = 180614
+yanked = false
+permissions = { network = [], cache = false, clipboard = false, notifications = false, commands = false }
+
+[[versions]]
+version = "1.0.5"
+api_version = "^1.0"
+source_commit = "7ba0de2e443a977c9f1ca624c5284227c17f1896"
+asset_url = "https://github.com/rslauncher/rayslash-module-calculator/releases/download/v1.0.5/rayslash.calculator-1.0.5.tar.zst"
+sha256 = "6861f988d94fcab91c1a539d894b90890dd00491f1c41a641a3e5d8e9881633a"
+size = 180909
 yanked = false
 permissions = { network = [], cache = false, clipboard = false, notifications = false, commands = false }
