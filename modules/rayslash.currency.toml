@@ -8,7 +8,7 @@ repository = "https://github.com/rslauncher/rayslash-module-currency"
 official = true
 review_status = "reviewed"
 github_stars = 0
-updated_at = "2026-11-21T16:15:23Z"
+updated_at = "2026-12-02T15:37:04Z"
 
 [[versions]]
 version = "1.0.1"
@@ -77,5 +77,15 @@ source_commit = "0e431de791338fd361de8b5a768586d7d738103d"
 asset_url = "https://github.com/rslauncher/rayslash-module-currency/releases/download/v1.0.7/rayslash.currency-1.0.7.tar.zst"
 sha256 = "9344c425a5e228c46aa1beaa180c27d837b44da9d420f8424daa3c454e621b85"
 size = 57873
+yanked = false
+permissions = { network = ["https://api.frankfurter.dev"], cache = true, clipboard = false, notifications = false, commands = false }
+
+[[versions]]
+version = "1.0.8"
+api_version = "^1.0"
+source_commit = "f4b8f422cc8184f322438ee3ff18f23c4108eaa6"
+asset_url = "https://github.com/rslauncher/rayslash-module-currency/releases/download/v1.0.8/rayslash.currency-1.0.8.tar.zst"
+sha256 = "1578f2587ec9b8811f5b7262e574ac98916f28d902a4e767564eeac1b56dcb84"
+size = 219585
 yanked = false
 permissions = { network = ["https://api.frankfurter.dev"], cache = true, clipboard = false, notifications = false, commands = false }
